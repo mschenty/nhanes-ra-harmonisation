@@ -7,7 +7,7 @@ authors:
     given-names: "Tianyi"
     orcid: "https://orcid.org/0009-0003-6565-8938"
 version: v1.0.0
-date-released: 2026-11-08
+date-released: 2026-11-16
 license: MIT
 keywords:
   - NHANES
@@ -15,7 +15,7 @@ keywords:
   - variable harmonisation
   - misclassification
   - reproducibility
-# doi: [ZENODO_DOI]        <- fill after creating the Zenodo deposit
+doi: "10.5281/zenodo.24274663"
 url: "https://github.com/mschenty/nhanes-ra-harmonisation"
 # preferred-citation:      <- fill with the published article after acceptance
 #   type: article
