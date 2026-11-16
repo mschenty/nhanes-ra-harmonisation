@@ -5,7 +5,7 @@ title: "Reproducibility bundle: cycle-specific harmonisation of self-reported
 authors:
   - family-names: "Chen"
     given-names: "Tianyi"
-    # orcid: "https://orcid.org/0009-0003-6565-8938"
+    orcid: "https://orcid.org/0009-0003-6565-8938"
 version: v1.0.0
 date-released: 2026-11-08
 license: MIT
@@ -16,7 +16,7 @@ keywords:
   - misclassification
   - reproducibility
 # doi: [ZENODO_DOI]        <- fill after creating the Zenodo deposit
-# url: [REPO_URL]          <- fill after creating the GitHub repository
+url: "https://github.com/mschenty/nhanes-ra-harmonisation"
 # preferred-citation:      <- fill with the published article after acceptance
 #   type: article
 #   doi: [ARTICLE_DOI]
