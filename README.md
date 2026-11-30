@@ -2,7 +2,7 @@
 
 Archive accompanying the manuscript *Cycle-specific harmonisation of self-reported rheumatoid arthritis in NHANES: the 2011 response-category change, its misclassification burden, and consequences for effect estimates*.
 
-> **Archive:** Deposited at Zenodo, DOI [10.5281/zenodo.24274663](https://doi.org/10.5281/zenodo.24274663) (v1.0.0). Source code repository: https://github.com/mschenty/nhanes-ra-harmonisation. Author: Tianyi Chen, ORCID 0009-0003-6565-8938.
+> **Archive:** Deposited at Zenodo, DOI [10.5281/zenodo.24274663](https://doi.org/10.5281/zenodo.24274663) (v1.0.0). Source code repository: https://github.com/mschenty/nhanes-ra-harmonisation. Authors: Tianyi Chen (ORCID 0009-0003-6565-8938), Yiran Ma (ORCID 0009-0006-6024-8843), and Xiaolong Yu (ORCID 0009-0005-6001-6738).
 
 ## Contents
 
@@ -11,7 +11,7 @@ Archive accompanying the manuscript *Cycle-specific harmonisation of self-report
 | `01_data/` | Harmonised individual-level dataset (76,848 × 40) and summaries |
 | `02_code/python/`, `02_code/R/` | All data-building, verification, analysis and figure scripts |
 | `03_results/tables/` | All result tables underlying the manuscript numbers, including MEC-weight primary and interview-weight sensitivity estimates |
-| `04_figures/` | Seven manuscript figures plus graphical abstract (8 sets), each as vector PDF, 300 dpi PNG and 600 dpi LZW TIFF, plus QA report |
+| `04_figures/` | Five main figures, two supplementary figures (S1-S2) plus graphical abstract (8 sets), each as vector PDF, 300 dpi PNG and 600 dpi LZW TIFF, plus QA report |
 | `05_verification/` | Five-layer verification of the 2011 codebook change (official HTML/PDF copies, MD5, frequencies) |
 | `06_audit/` | Paper-level reporting-audit matrices (both extraction passes) |
 | `07_supplement/` | References, search queries, ready-to-paste methods paragraphs, legends |
