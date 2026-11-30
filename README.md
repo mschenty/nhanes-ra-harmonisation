@@ -2,7 +2,7 @@
 
 Archive accompanying the manuscript *Cycle-specific harmonisation of self-reported rheumatoid arthritis in NHANES: the 2011 response-category change, its misclassification burden, and consequences for effect estimates*.
 
-> **Archive:** Deposited at Zenodo, DOI [10.5281/zenodo.24274663](https://doi.org/10.5281/zenodo.24274663) (v1.0.0). Source code repository: https://github.com/mschenty/nhanes-ra-harmonisation. Authors: Tianyi Chen (ORCID 0009-0003-6565-8938), Yiran Ma (ORCID 0009-0006-6024-8843), and Xiaolong Yu (ORCID 0009-0005-6001-6738).
+> **Archive:** Deposited at Zenodo, DOI [10.5281/zenodo.24693827](https://doi.org/10.5281/zenodo.24693827) (v1.1.0). Source code repository: https://github.com/mschenty/nhanes-ra-harmonisation. Authors: Tianyi Chen (ORCID 0009-0003-6565-8938), Yiran Ma (ORCID 0009-0006-6024-8843), and Xiaolong Yu (ORCID 0009-0005-6001-6738).
 
 ## Contents
 
