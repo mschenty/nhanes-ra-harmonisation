@@ -9,11 +9,14 @@ authors:
   - family-names: "Ma"
     given-names: "Yiran"
     orcid: "https://orcid.org/0009-0006-6024-8843"
+  - family-names: "Song"
+    given-names: "Ruixiao"
+    orcid: "https://orcid.org/0009-0006-7828-0243"
   - family-names: "Yu"
     given-names: "Xiaolong"
     orcid: "https://orcid.org/0009-0005-6001-6738"
-version: v1.1.0
-date-released: 2026-11-30
+version: v1.2.0
+date-released: 2026-12-01
 license: MIT
 keywords:
   - NHANES
@@ -21,6 +24,19 @@ keywords:
   - variable harmonisation
   - misclassification
   - reproducibility
+funding:
+  - awards:
+      - number: "2022CZBJ109"
+        title: "Changzhou High-Level Medical Talents Training Project"
+  - awards:
+      - number: "JSKLM-Y-2026-02"
+        title: "Open Project of the Jiangsu Key Laboratory of Laboratory Medicine"
+  - awards:
+      - number: "QN202547"
+        title: "Science and Technology Project of Changzhou Health Commission"
+  - awards:
+      - number: "WJZD202502"
+        title: "Health Science and Technology Development Project of the Three-Year Special Action for Strengthening Medical Services (2025–2027) in Public Medical Institutions of Wujin District"
 doi: "10.5281/zenodo.24693827"
 url: "https://github.com/mschenty/nhanes-ra-harmonisation"
 # preferred-citation:      <- fill with the published article after acceptance
