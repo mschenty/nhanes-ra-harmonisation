@@ -37,7 +37,7 @@ funding:
   - awards:
       - number: "WJZD202502"
         title: "Health Science and Technology Development Project of the Three-Year Special Action for Strengthening Medical Services (2025–2027) in Public Medical Institutions of Wujin District"
-doi: "10.5281/zenodo.24693827"
+doi: "10.5281/zenodo.24717029"
 url: "https://github.com/mschenty/nhanes-ra-harmonisation"
 # preferred-citation:      <- fill with the published article after acceptance
 #   type: article
