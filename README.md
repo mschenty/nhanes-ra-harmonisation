@@ -2,7 +2,7 @@
 
 Archive accompanying the manuscript *Cycle-specific harmonisation of self-reported rheumatoid arthritis in NHANES: the 2011 response-category change, its misclassification burden, and consequences for effect estimates*.
 
-> **Archive:** Deposited at Zenodo, DOI [10.5281/zenodo.24693827](https://doi.org/10.5281/zenodo.24693827) (v1.1.0). Source code repository: https://github.com/mschenty/nhanes-ra-harmonisation. Authors: Tianyi Chen (ORCID 0009-0003-6565-8938), Yiran Ma (ORCID 0009-0006-6024-8843), and Xiaolong Yu (ORCID 0009-0005-6001-6738).
+> **Archive:** Deposited at Zenodo, DOI [10.5281/zenodo.24693827](https://doi.org/10.5281/zenodo.24693827) (v1.2.0). Source code repository: https://github.com/mschenty/nhanes-ra-harmonisation. Authors: Tianyi Chen (ORCID 0009-0003-6565-8938), Yiran Ma (ORCID 0009-0006-6024-8843), Ruixiao Song (ORCID 0009-0006-7828-0243), and Xiaolong Yu (ORCID 0009-0005-6001-6738).
 
 ## Contents
 
@@ -39,6 +39,10 @@ Verify a download with `sha256sum -c SHA256SUMS`.
 4. `02_code/R/paper_analysis.R` — reproduce all tables in `03_results/tables/`.
 5. `02_code/R/manuscript_figures.R` — reproduce `04_figures/`.
 6. `02_code/python/audit_ra_definition_reporting.py` and `audit_recheck.py` — reproduce `06_audit/`.
+
+## Funding
+
+This work was supported by the Changzhou High-Level Medical Talents Training Project (2022CZBJ109), the Open Project of the Jiangsu Key Laboratory of Laboratory Medicine (JSKLM-Y-2026-02), the Science and Technology Project of Changzhou Health Commission (QN202547), and the Health Science and Technology Development Project of the Three-Year Special Action for Strengthening Medical Services (2025–2027) in Public Medical Institutions of Wujin District (WJZD202502).
 
 ## Licence
 
