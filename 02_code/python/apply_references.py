@@ -1,5 +1,7 @@
 # -*- coding: utf-8 -*-
-"""把 citation_insertion_map.md 的 KEY=NUM 映射套用到两份稿件，并注入编号文献表。
+"""[ARCHIVED 2026-12-25] Historical Markdown citation workflow only; not part of the current data-analysis reproduction chain. The authoritative current reference outputs are in 07_supplement/ and are aligned to MRM/Manuscript.docx.
+
+把 citation_insertion_map.md 的 KEY=NUM 映射套用到两份稿件，并注入编号文献表。
 
 输入：
   citation_insertion_map.md  （含 ``` 包裹的 KEY=NUM 代码块）

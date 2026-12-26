@@ -1,5 +1,7 @@
 # -*- coding: utf-8 -*-
-"""把两份稿件从「主题分组编号」改为严格的 Vancouver 首次出现顺序编号。
+"""[ARCHIVED 2026-12-25] Historical Markdown renumbering workflow only; not part of the current data-analysis reproduction chain. The [21-25] example below describes the pre-renumbering historical draft, not the current MRM manuscript. Authoritative current outputs are in 07_supplement/.
+
+把两份稿件从「主题分组编号」改为严格的 Vancouver 首次出现顺序编号。
 
 背景：references_final.md 按 (a)–(i) 主题分组编号，正文首次出现的却是 [21-25]。
 多数 1 区期刊要求参考文献按正文首次引用顺序编号。两稿首次出现顺序已验证完全一致，

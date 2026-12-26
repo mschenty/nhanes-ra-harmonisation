@@ -1,5 +1,7 @@
 # -*- coding: utf-8 -*-
-"""Stage 2 (doc-formatter)：把定稿的中/英文论文 Markdown 转成单个完整 HTML。
+"""[ARCHIVED 2026-12-25] Historical Markdown-to-HTML build script from an earlier manuscript workflow. Its hard-coded paths, old subtitle and figure-count strings are retained as development provenance and do not describe the current MRM/Manuscript.docx submission version; this script is not part of the data-analysis reproduction chain.
+
+Stage 2 (doc-formatter)：把定稿的中/英文论文 Markdown 转成单个完整 HTML。
 
 复用本项目既有版式契约（cover / TOC / report-body 三节 + design-token 变量化），
 但不使用业务报告的「执行摘要」，改为论文专用的「稿件信息」块。

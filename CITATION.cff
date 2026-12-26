@@ -1,7 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this archive, please cite it and the associated article."
-title: "Reproducibility bundle: cycle-specific harmonisation of self-reported
-  rheumatoid arthritis in NHANES"
+title: "Beyond valid codes: a source-verified workflow for cross-cycle harmonisation of self-reported outcomes in public-use surveys — worked example: self-reported rheumatoid arthritis in the National Health and Nutrition Examination Survey"
 authors:
   - family-names: "Chen"
     given-names: "Tianyi"
@@ -15,8 +14,8 @@ authors:
   - family-names: "Yu"
     given-names: "Xiaolong"
     orcid: "https://orcid.org/0009-0005-6001-6738"
-version: v1.2.0
-date-released: 2026-12-01
+version: v1.3.0
+date-released: 2026-12-26
 license: MIT
 keywords:
   - NHANES
@@ -37,8 +36,10 @@ funding:
   - awards:
       - number: "WJZD202502"
         title: "Health Science and Technology Development Project of the Three-Year Special Action for Strengthening Medical Services (2025–2027) in Public Medical Institutions of Wujin District"
-doi: "10.5281/zenodo.24717029"
+doi: "10.5281/zenodo.25652743"
 url: "https://github.com/mschenty/nhanes-ra-harmonisation"
+# Zenodo concept DOI for all versions: 10.5281/zenodo.24274662
+# Previous v1.2.0 version DOI: 10.5281/zenodo.24717029
 # preferred-citation:      <- fill with the published article after acceptance
 #   type: article
 #   doi: [ARTICLE_DOI]
